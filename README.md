@@ -18,6 +18,7 @@ Rio de Janeiro, Brazil 🇧🇷
 
 I am a Brazilian engineer and software developer interested in the intersection of engineering, artificial intelligence, automation and scientific computing. I build practical software systems and experimental tools, from AI agents and data pipelines to robotic simulations and web applications.
 
+- **Master's studies in Applied Nuclear Engineering** — Federal University of Rio de Janeiro (COPPE/UFRJ)
 - **Chemical Engineering** — Fluminense Federal University (UFF)
 - **Bachelor's degree in Information Systems** — Federal Center for Technological Education of Rio de Janeiro (CEFET/RJ)
 - **Industrial Chemistry Technician** — Federal Institute of Rio de Janeiro (IFRJ)
