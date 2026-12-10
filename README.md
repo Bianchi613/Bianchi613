@@ -59,6 +59,12 @@ I am a Brazilian engineer and software developer interested in the intersection 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
+### GIS & geospatial tools
+
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+
+Experience with QGIS, geospatial data analysis, digital mapping and the QGIS plugin ecosystem.
+
 ## 🚀 Featured Projects
 
 | Project | Description |
@@ -75,6 +81,7 @@ I am a Brazilian engineer and software developer interested in the intersection 
 - Artificial intelligence and autonomous agents
 - Scientific computing and research automation
 - Data processing and information systems
+- Geographic information systems (GIS) and geospatial analysis
 - Robotics and multi-agent systems
 - Software architecture, Linux and infrastructure
 - Applied engineering and industrial automation
